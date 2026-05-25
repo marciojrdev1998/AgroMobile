@@ -1,50 +1,24 @@
-# Welcome to your Expo app 👋
+# 🌱 AgroMobile
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo desenvolvido para a disciplina de Programação para Dispositivos Móveis em Android, com foco em impacto social e econômico rural.
 
-## Get started
+## 👥 Integrantes
+* [Márcio Júnior De Lima Galvão]
 
-1. Install dependencies
+## 🎯 O Problema Social Escolhido
+**Apoio Local e Econômico:** O AgroMobile foi criado para auxiliar pequenos produtores rurais e trabalhadores do campo na gestão diária de suas colheitas. Em muitas áreas rurais, o controle de produção ainda é feito em cadernos de papel, o que gera perda de dados e desorganização. Além disso, a falta de conectividade com a internet no campo inviabiliza o uso de sistemas tradicionais em nuvem. 
 
+A solução proposta é um aplicativo de interface limpa e funcionamento **100% offline (offline-first)**, permitindo o registro, edição e exclusão das colheitas diretamente no dispositivo do usuário, garantindo a preservação dos dados até que o produtor possa exportá-los ou analisá-los posteriormente.
+
+## 🛠️ Tecnologias Utilizadas
+* **Framework:** React Native com Expo (Expo Router)
+* **Persistência de Dados:** SQLite (expo-sqlite) para funcionamento nativo e offline.
+* **Navegação:** Bottom Tabs Navigation.
+
+## 🚀 Como rodar o projeto
+
+1. Certifique-se de ter o [Node.js](https://nodejs.org/) instalado.
+2. Clone este repositório no seu computador.
+3. Abra o terminal na pasta do projeto e instale as dependências:
    ```bash
    npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
